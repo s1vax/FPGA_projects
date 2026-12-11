@@ -2,7 +2,7 @@
 
 
 ### 📌 Some abbreviations (like "C_V", "C_IV", "X_N_3", etc.) are for the following FPGAs:
- - C --> Altera Cyclone / V, IV (Board model)
+ - C --> Altera Cyclone (Board model) / V, IV (Version number of the board model)
  - X --> Xilinx / N --> Nexys (Board model) / N° [e.g: 3] (Version number of the board model)
  - X --> Xilinx / Z --> Zedboard (Board model)
  - X --> Xilinx / P --> Pynq (Board model)
